@@ -1,0 +1,152 @@
+{
+ "model": "X-T5",
+ "slots": [
+  {
+   "slot": 1,
+   "name": "KODAK GOLD 200",
+   "recipe": {
+    "filmSim": "classicChrome",
+    "monoFilter": null,
+    "grain": "off",
+    "grainSize": null,
+    "colorChrome": "weak",
+    "colorChromeBlue": "off",
+    "dynamicRange": 400,
+    "highlight": -1.5,
+    "shadow": 0.5,
+    "color": 3.0,
+    "sharpness": -2.0,
+    "noiseReduction": -4,
+    "clarity": -2.0,
+    "monoWarmCool": null,
+    "monoMagentaGreen": null
+   }
+  },
+  {
+   "slot": 2,
+   "name": "KODAK T-MAX P3200",
+   "recipe": {
+    "filmSim": "acros",
+    "monoFilter": null,
+    "grain": "strong",
+    "grainSize": "large",
+    "colorChrome": "off",
+    "colorChromeBlue": "off",
+    "dynamicRange": 400,
+    "highlight": 1.0,
+    "shadow": 3.0,
+    "color": null,
+    "sharpness": 2.0,
+    "noiseReduction": -4,
+    "clarity": 1.0,
+    "monoWarmCool": 0.0,
+    "monoMagentaGreen": 0
+   }
+  },
+  {
+   "slot": 3,
+   "name": "REALA ACE",
+   "recipe": {
+    "filmSim": "classicNeg",
+    "monoFilter": null,
+    "grain": "weak",
+    "grainSize": "small",
+    "colorChrome": "strong",
+    "colorChromeBlue": "strong",
+    "dynamicRange": 400,
+    "highlight": -1.5,
+    "shadow": -2.0,
+    "color": 2.0,
+    "sharpness": 0.0,
+    "noiseReduction": -4,
+    "clarity": -2.0,
+    "monoWarmCool": null,
+    "monoMagentaGreen": null
+   }
+  },
+  {
+   "slot": 4,
+   "name": "PORTRA 800",
+   "recipe": {
+    "filmSim": "classicChrome",
+    "monoFilter": null,
+    "grain": "strong",
+    "grainSize": "large",
+    "colorChrome": "strong",
+    "colorChromeBlue": "off",
+    "dynamicRange": 400,
+    "highlight": -1.0,
+    "shadow": -0.5,
+    "color": 3.0,
+    "sharpness": -2.0,
+    "noiseReduction": -4,
+    "clarity": -3.0,
+    "monoWarmCool": null,
+    "monoMagentaGreen": null
+   }
+  },
+  {
+   "slot": 5,
+   "name": "ETERNA SUMMER",
+   "recipe": {
+    "filmSim": "eterna",
+    "monoFilter": null,
+    "grain": "strong",
+    "grainSize": "small",
+    "colorChrome": "strong",
+    "colorChromeBlue": "weak",
+    "dynamicRange": 400,
+    "highlight": 2.5,
+    "shadow": 0.0,
+    "color": 4.0,
+    "sharpness": -1.0,
+    "noiseReduction": -4,
+    "clarity": -3.0,
+    "monoWarmCool": null,
+    "monoMagentaGreen": null
+   }
+  },
+  {
+   "slot": 6,
+   "name": "PRO NEG 160C",
+   "recipe": {
+    "filmSim": "nostalgicNeg",
+    "monoFilter": null,
+    "grain": "weak",
+    "grainSize": "small",
+    "colorChrome": "strong",
+    "colorChromeBlue": "weak",
+    "dynamicRange": 200,
+    "highlight": -1.5,
+    "shadow": -1.5,
+    "color": 4.0,
+    "sharpness": -1.0,
+    "noiseReduction": -4,
+    "clarity": -1.0,
+    "monoWarmCool": null,
+    "monoMagentaGreen": null
+   }
+  },
+  {
+   "slot": 7,
+   "name": "FUJI NEG",
+   "recipe": {
+    "filmSim": "proNegHi",
+    "monoFilter": null,
+    "grain": "strong",
+    "grainSize": "small",
+    "colorChrome": "strong",
+    "colorChromeBlue": "off",
+    "dynamicRange": 100,
+    "highlight": 0.0,
+    "shadow": -2.0,
+    "color": -2.0,
+    "sharpness": -2.0,
+    "noiseReduction": -4,
+    "clarity": -2.0,
+    "monoWarmCool": null,
+    "monoMagentaGreen": null
+   }
+  }
+ ]
+}

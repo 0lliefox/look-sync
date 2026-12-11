@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+  <title>Look Sync</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="titlebar"></div>
+
+  <main>
+    <section id="start" class="start">
+      <h1>Drop a folder of photos</h1>
+      <p>Adds each photo's in-camera look to Lightroom Classic.</p>
+      <button id="pick" class="primary">Choose folder…</button>
+    </section>
+
+    <section id="loading" class="start" hidden>
+      <p id="progress-text">Reading photos…</p>
+      <div class="bar"><span id="progress-bar"></span></div>
+    </section>
+
+    <section id="folder-view" hidden>
+      <header class="folder-head">
+        <div>
+          <h1 id="folder-name"></h1>
+          <p id="folder-count" class="muted"></p>
+        </div>
+        <button id="change" class="link">Change folder</button>
+      </header>
+      <ul id="looks" class="looks"></ul>
+      <div id="notes" class="notes"></div>
+    </section>
+
+    <section id="done" class="done" hidden>
+      <h1 id="done-title"></h1>
+      <p id="done-extra" class="muted"></p>
+      <p>Now in Lightroom Classic:</p>
+      <ol>
+        <li>Select the photos from <strong id="done-folder"></strong>.</li>
+        <li>Choose <strong>Metadata → Read Metadata from Files</strong>.</li>
+      </ol>
+      <button id="done-ok" class="primary">Done</button>
+    </section>
+  </main>
+
+  <footer id="bottom" class="bottom">
+    <button id="catalog" class="link muted"></button>
+    <div class="bottom-right">
+      <button id="presets" class="link muted" hidden>Export as presets</button>
+      <button id="apply" class="primary" hidden></button>
+    </div>
+  </footer>
+
+  <dialog id="ask-dialog">
+    <form method="dialog">
+      <h2>Overwrite edited photos?</h2>
+      <p class="muted">These have Lightroom edits or another app's sidecar. Overwriting replaces their develop settings; ratings, labels and keywords are kept.</p>
+      <p class="set-all">Set all: <button type="button" class="link" data-all="skip">Skip</button> · <button type="button" class="link" data-all="overwrite">Overwrite</button></p>
+      <ul id="ask-list" class="ask-list"></ul>
+      <div class="dialog-actions">
+        <button value="cancel">Cancel</button>
+        <button value="confirm" class="primary">Apply</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="message-dialog">
+    <form method="dialog">
+      <h2 id="message-title"></h2>
+      <div id="message-body" class="muted"></div>
+      <div class="dialog-actions">
+        <button value="close" class="primary">OK</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

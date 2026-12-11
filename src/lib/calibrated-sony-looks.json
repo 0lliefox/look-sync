@@ -1,0 +1,3202 @@
+{
+ "make=sony;processing=Standard;style=Standard;saturation=0;contrast=0;sharpness=0;dro=auto;effect=": {
+  "label": "Standard, DRO auto",
+  "attrs": {},
+  "curves": {},
+  "realPhotoRejected": {
+   "trainDays": [
+    "2026-09-25",
+    "2026-09-28",
+    "2026-10-06",
+    "2026-10-11",
+    "2026-10-22",
+    "2026-10-24",
+    "2026-10-28",
+    "2026-10-30"
+   ],
+   "testDays": [
+    "2026-09-26",
+    "2026-10-01",
+    "2026-10-09",
+    "2026-10-18",
+    "2026-10-23",
+    "2026-10-27",
+    "2026-10-29"
+   ],
+   "train": 14,
+   "test": 24,
+   "train_dE": [
+    2.193741496104587,
+    1.5151305348478405
+   ],
+   "test_dE": [
+    2.068494902085408,
+    2.1956447185497407
+   ],
+   "testImproved": "13/24",
+   "params": {
+    "knot16": 2.06,
+    "knot40": 1.08,
+    "knot64": 2.07,
+    "knot96": 1.07,
+    "knot128": 1.91,
+    "knot160": 2.09,
+    "knot192": 1.62,
+    "knot224": 1.74,
+    "Redknot160": -0.68,
+    "Redknot224": 2.5,
+    "Greenknot32": -0.66,
+    "Greenknot160": -0.55,
+    "Greenknot224": 2.12,
+    "Blueknot32": 0.85,
+    "Blueknot96": 1.39,
+    "Blueknot160": 1.36,
+    "Blueknot224": 1.63,
+    "HueAdjustmentRed": 3.18,
+    "HueAdjustmentOrange": -3.65,
+    "HueAdjustmentYellow": -1.45,
+    "HueAdjustmentGreen": -7.26,
+    "HueAdjustmentAqua": 6.45,
+    "HueAdjustmentBlue": 1.94,
+    "HueAdjustmentPurple": -3.44,
+    "HueAdjustmentMagenta": 0.94,
+    "SaturationAdjustmentOrange": -8.05,
+    "SaturationAdjustmentYellow": -7.13,
+    "SaturationAdjustmentGreen": 11.96,
+    "SaturationAdjustmentAqua": -3.42,
+    "SaturationAdjustmentBlue": 1.76,
+    "SaturationAdjustmentPurple": -2.61,
+    "SaturationAdjustmentMagenta": -1.51,
+    "LuminanceAdjustmentRed": 2.04,
+    "LuminanceAdjustmentYellow": 5.6,
+    "LuminanceAdjustmentGreen": -1.45,
+    "LuminanceAdjustmentAqua": -1.63,
+    "LuminanceAdjustmentBlue": -4.87,
+    "LuminanceAdjustmentPurple": -0.73,
+    "Saturation": -1.42,
+    "Vibrance": -2.54,
+    "RedHue": 8.9,
+    "GreenHue": -0.98,
+    "GreenSaturation": 0.76,
+    "BlueHue": 1.97,
+    "BlueSaturation": 1.31
+   },
+   "x": [
+    2.062,
+    1.08,
+    2.068,
+    1.073,
+    1.908,
+    2.087,
+    1.616,
+    1.743,
+    0.04,
+    0.079,
+    -0.679,
+    2.496,
+    -0.664,
+    -0.389,
+    -0.55,
+    2.122,
+    0.847,
+    1.39,
+    1.36,
+    1.628,
+    3.176,
+    -3.651,
+    -1.451,
+    -7.256,
+    6.45,
+    1.939,
+    -3.443,
+    0.94,
+    0.006,
+    -8.054,
+    -7.126,
+    11.959,
+    -3.416,
+    1.763,
+    -2.612,
+    -1.514,
+    2.042,
+    -0.445,
+    5.598,
+    -1.447,
+    -1.625,
+    -4.874,
+    -0.729,
+    0.354,
+    -1.423,
+    -2.543,
+    8.901,
+    0.051,
+    -0.984,
+    0.755,
+    1.974,
+    1.308
+   ]
+  }
+ },
+ "make=sony;processing=Cine1;style=Standard;saturation=17;contrast=0;sharpness=0;dro=off;effect=": {
+  "label": "Cine1 profile, saturation +17",
+  "attrs": {
+   "HueAdjustmentRed": -1,
+   "HueAdjustmentOrange": 4,
+   "HueAdjustmentGreen": -16,
+   "HueAdjustmentAqua": -1,
+   "HueAdjustmentBlue": -8,
+   "HueAdjustmentPurple": -4,
+   "SaturationAdjustmentRed": -2,
+   "SaturationAdjustmentYellow": 9,
+   "SaturationAdjustmentGreen": 14,
+   "SaturationAdjustmentAqua": -1,
+   "SaturationAdjustmentBlue": -6,
+   "SaturationAdjustmentPurple": -4,
+   "SaturationAdjustmentMagenta": -1,
+   "LuminanceAdjustmentRed": -7,
+   "LuminanceAdjustmentOrange": -6,
+   "LuminanceAdjustmentYellow": -4,
+   "LuminanceAdjustmentGreen": 6,
+   "LuminanceAdjustmentBlue": -6,
+   "LuminanceAdjustmentPurple": -2,
+   "LuminanceAdjustmentMagenta": -1,
+   "Saturation": -15,
+   "Vibrance": 5,
+   "RedHue": -2,
+   "RedSaturation": 2,
+   "GreenHue": -16,
+   "GreenSaturation": -7,
+   "BlueHue": 20,
+   "BlueSaturation": -8
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     25.74
+    ],
+    [
+     30.0,
+     41.16
+    ],
+    [
+     45.0,
+     55.05
+    ],
+    [
+     60.0,
+     67.34
+    ],
+    [
+     75.0,
+     80.28
+    ],
+    [
+     90.0,
+     93.46
+    ],
+    [
+     105.0,
+     106.73
+    ],
+    [
+     120.0,
+     120.06
+    ],
+    [
+     135.0,
+     134.04
+    ],
+    [
+     150.0,
+     148.76
+    ],
+    [
+     165.0,
+     163.97
+    ],
+    [
+     180.0,
+     180.14
+    ],
+    [
+     195.0,
+     196.43
+    ],
+    [
+     210.0,
+     213.18
+    ],
+    [
+     225.0,
+     229.66
+    ],
+    [
+     240.0,
+     242.33
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.34
+    ],
+    [
+     30.0,
+     30.69
+    ],
+    [
+     45.0,
+     45.25
+    ],
+    [
+     60.0,
+     59.7
+    ],
+    [
+     75.0,
+     74.14
+    ],
+    [
+     90.0,
+     88.59
+    ],
+    [
+     105.0,
+     103.86
+    ],
+    [
+     120.0,
+     119.7
+    ],
+    [
+     135.0,
+     135.53
+    ],
+    [
+     150.0,
+     151.36
+    ],
+    [
+     165.0,
+     166.68
+    ],
+    [
+     180.0,
+     180.98
+    ],
+    [
+     195.0,
+     195.28
+    ],
+    [
+     210.0,
+     209.58
+    ],
+    [
+     225.0,
+     223.96
+    ],
+    [
+     240.0,
+     239.48
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.54
+    ],
+    [
+     30.0,
+     31.09
+    ],
+    [
+     45.0,
+     45.49
+    ],
+    [
+     60.0,
+     59.73
+    ],
+    [
+     75.0,
+     73.96
+    ],
+    [
+     90.0,
+     88.19
+    ],
+    [
+     105.0,
+     103.58
+    ],
+    [
+     120.0,
+     119.74
+    ],
+    [
+     135.0,
+     135.89
+    ],
+    [
+     150.0,
+     152.05
+    ],
+    [
+     165.0,
+     167.57
+    ],
+    [
+     180.0,
+     181.8
+    ],
+    [
+     195.0,
+     196.03
+    ],
+    [
+     210.0,
+     210.26
+    ],
+    [
+     225.0,
+     224.56
+    ],
+    [
+     240.0,
+     239.78
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     16.12
+    ],
+    [
+     30.0,
+     32.24
+    ],
+    [
+     45.0,
+     48.35
+    ],
+    [
+     60.0,
+     64.46
+    ],
+    [
+     75.0,
+     80.57
+    ],
+    [
+     90.0,
+     96.67
+    ],
+    [
+     105.0,
+     111.93
+    ],
+    [
+     120.0,
+     126.62
+    ],
+    [
+     135.0,
+     141.31
+    ],
+    [
+     150.0,
+     156.0
+    ],
+    [
+     165.0,
+     170.72
+    ],
+    [
+     180.0,
+     185.51
+    ],
+    [
+     195.0,
+     200.3
+    ],
+    [
+     210.0,
+     215.09
+    ],
+    [
+     225.0,
+     229.73
+    ],
+    [
+     240.0,
+     242.37
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "trainDays": [
+    "2026-09-25",
+    "2026-09-28"
+   ],
+   "testDays": [
+    "2026-09-26"
+   ],
+   "train": 14,
+   "test": 24,
+   "train_dE": [
+    5.537322368901946,
+    1.3007880691353577
+   ],
+   "test_dE": [
+    5.242253984757657,
+    1.8462528097716755
+   ],
+   "testImproved": "24/24",
+   "params": {
+    "knot16": 11.46,
+    "knot40": 10.95,
+    "knot64": 6.62,
+    "knot96": 2.73,
+    "knot128": -0.83,
+    "knot160": -1.42,
+    "knot192": 1.08,
+    "knot224": 4.82,
+    "Redknot32": 0.73,
+    "Redknot96": -1.63,
+    "Redknot160": 1.91,
+    "Redknot224": -1.08,
+    "Greenknot32": 1.16,
+    "Greenknot96": -2.12,
+    "Greenknot160": 2.83,
+    "Blueknot32": 2.39,
+    "Blueknot96": 7.12,
+    "Blueknot160": 5.79,
+    "Blueknot224": 4.89,
+    "HueAdjustmentRed": -1.31,
+    "HueAdjustmentOrange": 4.42,
+    "HueAdjustmentGreen": -15.97,
+    "HueAdjustmentAqua": -0.58,
+    "HueAdjustmentBlue": -7.77,
+    "HueAdjustmentPurple": -3.89,
+    "SaturationAdjustmentRed": -2.16,
+    "SaturationAdjustmentYellow": 8.77,
+    "SaturationAdjustmentGreen": 14.23,
+    "SaturationAdjustmentAqua": -0.68,
+    "SaturationAdjustmentBlue": -5.96,
+    "SaturationAdjustmentPurple": -4.36,
+    "SaturationAdjustmentMagenta": -0.73,
+    "LuminanceAdjustmentRed": -7.47,
+    "LuminanceAdjustmentOrange": -5.51,
+    "LuminanceAdjustmentYellow": -3.98,
+    "LuminanceAdjustmentGreen": 5.7,
+    "LuminanceAdjustmentBlue": -5.67,
+    "LuminanceAdjustmentPurple": -1.54,
+    "LuminanceAdjustmentMagenta": -0.5,
+    "Saturation": -14.86,
+    "Vibrance": 5.3,
+    "RedHue": -1.76,
+    "RedSaturation": 2.42,
+    "GreenHue": -16.41,
+    "GreenSaturation": -7.11,
+    "BlueHue": 20.04,
+    "BlueSaturation": -8.39
+   },
+   "x": [
+    11.459,
+    10.95,
+    6.62,
+    2.727,
+    -0.829,
+    -1.422,
+    1.079,
+    4.816,
+    0.735,
+    -1.635,
+    1.912,
+    -1.075,
+    1.161,
+    -2.119,
+    2.826,
+    -0.458,
+    2.395,
+    7.117,
+    5.788,
+    4.89,
+    -1.306,
+    4.424,
+    -0.024,
+    -15.966,
+    -0.581,
+    -7.775,
+    -3.893,
+    0.187,
+    -2.163,
+    0.133,
+    8.775,
+    14.23,
+    -0.675,
+    -5.957,
+    -4.357,
+    -0.73,
+    -7.472,
+    -5.509,
+    -3.979,
+    5.696,
+    -0.165,
+    -5.673,
+    -1.541,
+    -0.502,
+    -14.862,
+    5.298,
+    -1.76,
+    2.424,
+    -16.409,
+    -7.11,
+    20.037,
+    -8.395
+   ]
+  }
+ },
+ "make=sony;processing=Movie;style=Standard;saturation=32;contrast=0;sharpness=0;dro=off;effect=": {
+  "label": "Movie profile, saturation +32",
+  "attrs": {
+   "HueAdjustmentRed": -23,
+   "HueAdjustmentOrange": 2,
+   "HueAdjustmentYellow": -12,
+   "HueAdjustmentGreen": -19,
+   "HueAdjustmentAqua": -2,
+   "HueAdjustmentBlue": 1,
+   "HueAdjustmentPurple": -15,
+   "HueAdjustmentMagenta": -33,
+   "SaturationAdjustmentRed": -9,
+   "SaturationAdjustmentOrange": -4,
+   "SaturationAdjustmentYellow": 5,
+   "SaturationAdjustmentGreen": -2,
+   "SaturationAdjustmentAqua": -2,
+   "SaturationAdjustmentBlue": -3,
+   "SaturationAdjustmentPurple": 2,
+   "SaturationAdjustmentMagenta": -16,
+   "LuminanceAdjustmentRed": 20,
+   "LuminanceAdjustmentOrange": 3,
+   "LuminanceAdjustmentYellow": -2,
+   "LuminanceAdjustmentGreen": 3,
+   "LuminanceAdjustmentAqua": 2,
+   "LuminanceAdjustmentBlue": -14,
+   "LuminanceAdjustmentPurple": -16,
+   "LuminanceAdjustmentMagenta": -19,
+   "Saturation": -3,
+   "Vibrance": 14,
+   "RedHue": -5,
+   "RedSaturation": -6,
+   "GreenHue": -53,
+   "GreenSaturation": 15,
+   "BlueHue": -8,
+   "BlueSaturation": 29
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     18.59
+    ],
+    [
+     30.0,
+     35.86
+    ],
+    [
+     45.0,
+     51.43
+    ],
+    [
+     60.0,
+     63.76
+    ],
+    [
+     75.0,
+     77.33
+    ],
+    [
+     90.0,
+     91.35
+    ],
+    [
+     105.0,
+     106.2
+    ],
+    [
+     120.0,
+     121.61
+    ],
+    [
+     135.0,
+     137.25
+    ],
+    [
+     150.0,
+     153.16
+    ],
+    [
+     165.0,
+     168.56
+    ],
+    [
+     180.0,
+     182.97
+    ],
+    [
+     195.0,
+     198.52
+    ],
+    [
+     210.0,
+     218.61
+    ],
+    [
+     225.0,
+     237.92
+    ],
+    [
+     240.0,
+     246.46
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     17.04
+    ],
+    [
+     30.0,
+     34.08
+    ],
+    [
+     45.0,
+     47.56
+    ],
+    [
+     60.0,
+     60.5
+    ],
+    [
+     75.0,
+     73.44
+    ],
+    [
+     90.0,
+     86.37
+    ],
+    [
+     105.0,
+     100.43
+    ],
+    [
+     120.0,
+     115.22
+    ],
+    [
+     135.0,
+     130.02
+    ],
+    [
+     150.0,
+     144.82
+    ],
+    [
+     165.0,
+     160.4
+    ],
+    [
+     180.0,
+     177.56
+    ],
+    [
+     195.0,
+     194.72
+    ],
+    [
+     210.0,
+     211.88
+    ],
+    [
+     225.0,
+     228.78
+    ],
+    [
+     240.0,
+     241.89
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     17.15
+    ],
+    [
+     30.0,
+     34.29
+    ],
+    [
+     45.0,
+     48.34
+    ],
+    [
+     60.0,
+     61.91
+    ],
+    [
+     75.0,
+     75.47
+    ],
+    [
+     90.0,
+     89.04
+    ],
+    [
+     105.0,
+     103.07
+    ],
+    [
+     120.0,
+     117.41
+    ],
+    [
+     135.0,
+     131.75
+    ],
+    [
+     150.0,
+     146.09
+    ],
+    [
+     165.0,
+     161.6
+    ],
+    [
+     180.0,
+     179.46
+    ],
+    [
+     195.0,
+     197.33
+    ],
+    [
+     210.0,
+     215.19
+    ],
+    [
+     225.0,
+     232.61
+    ],
+    [
+     240.0,
+     243.81
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     16.99
+    ],
+    [
+     30.0,
+     33.98
+    ],
+    [
+     45.0,
+     49.83
+    ],
+    [
+     60.0,
+     65.51
+    ],
+    [
+     75.0,
+     81.19
+    ],
+    [
+     90.0,
+     96.86
+    ],
+    [
+     105.0,
+     110.89
+    ],
+    [
+     120.0,
+     123.8
+    ],
+    [
+     135.0,
+     136.72
+    ],
+    [
+     150.0,
+     149.64
+    ],
+    [
+     165.0,
+     164.06
+    ],
+    [
+     180.0,
+     181.48
+    ],
+    [
+     195.0,
+     198.9
+    ],
+    [
+     210.0,
+     216.32
+    ],
+    [
+     225.0,
+     233.3
+    ],
+    [
+     240.0,
+     244.15
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "trainDays": [
+    "2026-09-29",
+    "2026-10-18",
+    "2026-10-23",
+    "2026-10-27",
+    "2026-10-29"
+   ],
+   "testDays": [
+    "2026-10-06",
+    "2026-10-22",
+    "2026-10-24",
+    "2026-10-28",
+    "2026-10-30"
+   ],
+   "train": 14,
+   "test": 24,
+   "train_dE": [
+    4.5087804533570495,
+    1.666040474551508
+   ],
+   "test_dE": [
+    4.743472993089807,
+    2.5360740017422185
+   ],
+   "testImproved": "24/24",
+   "params": {
+    "knot16": 3.83,
+    "knot40": 7.31,
+    "knot64": 3.05,
+    "knot96": 0.96,
+    "knot128": 1.82,
+    "knot160": 3.76,
+    "knot192": 2.5,
+    "knot224": 13.36,
+    "Redknot32": 4.35,
+    "Redknot96": -4.45,
+    "Redknot160": -5.32,
+    "Redknot224": 3.9,
+    "Greenknot32": 4.58,
+    "Greenknot96": -1.53,
+    "Greenknot160": -4.35,
+    "Greenknot224": 7.86,
+    "Blueknot32": 4.24,
+    "Blueknot96": 7.14,
+    "Blueknot160": -1.75,
+    "Blueknot224": 8.58,
+    "HueAdjustmentRed": -22.65,
+    "HueAdjustmentOrange": 1.86,
+    "HueAdjustmentYellow": -12.09,
+    "HueAdjustmentGreen": -18.73,
+    "HueAdjustmentAqua": -1.89,
+    "HueAdjustmentBlue": 0.81,
+    "HueAdjustmentPurple": -15.27,
+    "HueAdjustmentMagenta": -32.52,
+    "SaturationAdjustmentRed": -8.79,
+    "SaturationAdjustmentOrange": -4.18,
+    "SaturationAdjustmentYellow": 5.24,
+    "SaturationAdjustmentGreen": -2.41,
+    "SaturationAdjustmentAqua": -1.7,
+    "SaturationAdjustmentBlue": -3.47,
+    "SaturationAdjustmentPurple": 1.98,
+    "SaturationAdjustmentMagenta": -16.12,
+    "LuminanceAdjustmentRed": 19.78,
+    "LuminanceAdjustmentOrange": 3.0,
+    "LuminanceAdjustmentYellow": -2.33,
+    "LuminanceAdjustmentGreen": 2.96,
+    "LuminanceAdjustmentAqua": 2.0,
+    "LuminanceAdjustmentBlue": -13.85,
+    "LuminanceAdjustmentPurple": -15.81,
+    "LuminanceAdjustmentMagenta": -18.9,
+    "Saturation": -2.52,
+    "Vibrance": 13.84,
+    "RedHue": -5.47,
+    "RedSaturation": -5.7,
+    "GreenHue": -53.49,
+    "GreenSaturation": 14.84,
+    "BlueHue": -7.93,
+    "BlueSaturation": 28.77
+   },
+   "x": [
+    3.83,
+    7.313,
+    3.052,
+    0.959,
+    1.821,
+    3.762,
+    2.498,
+    13.355,
+    4.348,
+    -4.451,
+    -5.319,
+    3.901,
+    4.58,
+    -1.532,
+    -4.354,
+    7.865,
+    4.244,
+    7.136,
+    -1.751,
+    8.581,
+    -22.652,
+    1.864,
+    -12.088,
+    -18.73,
+    -1.89,
+    0.815,
+    -15.274,
+    -32.52,
+    -8.788,
+    -4.175,
+    5.244,
+    -2.415,
+    -1.697,
+    -3.475,
+    1.983,
+    -16.124,
+    19.776,
+    3.001,
+    -2.329,
+    2.961,
+    1.995,
+    -13.85,
+    -15.81,
+    -18.9,
+    -2.517,
+    13.842,
+    -5.467,
+    -5.7,
+    -53.491,
+    14.836,
+    -7.927,
+    28.765
+   ]
+  }
+ },
+ "make=sony;processing=Neutral;style=Neutral;saturation=0;contrast=0;sharpness=0;dro=auto;effect=": {
+  "label": "Neutral, DRO auto",
+  "attrs": {
+   "HueAdjustmentRed": 2,
+   "HueAdjustmentOrange": -6,
+   "HueAdjustmentYellow": -1,
+   "HueAdjustmentGreen": -1,
+   "HueAdjustmentAqua": -1,
+   "HueAdjustmentBlue": 1,
+   "SaturationAdjustmentRed": 1,
+   "SaturationAdjustmentOrange": -5,
+   "SaturationAdjustmentYellow": 1,
+   "SaturationAdjustmentBlue": 2,
+   "SaturationAdjustmentPurple": -1,
+   "SaturationAdjustmentMagenta": -1,
+   "LuminanceAdjustmentRed": 2,
+   "LuminanceAdjustmentOrange": -2,
+   "LuminanceAdjustmentBlue": -1,
+   "LuminanceAdjustmentPurple": 1,
+   "Saturation": -3,
+   "Vibrance": -1,
+   "RedHue": 4,
+   "GreenSaturation": -2,
+   "BlueSaturation": -7
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     17.45
+    ],
+    [
+     30.0,
+     33.4
+    ],
+    [
+     45.0,
+     48.66
+    ],
+    [
+     60.0,
+     62.77
+    ],
+    [
+     75.0,
+     77.52
+    ],
+    [
+     90.0,
+     92.51
+    ],
+    [
+     105.0,
+     107.28
+    ],
+    [
+     120.0,
+     121.92
+    ],
+    [
+     135.0,
+     136.64
+    ],
+    [
+     150.0,
+     151.43
+    ],
+    [
+     165.0,
+     166.01
+    ],
+    [
+     180.0,
+     180.14
+    ],
+    [
+     195.0,
+     194.96
+    ],
+    [
+     210.0,
+     212.52
+    ],
+    [
+     225.0,
+     229.75
+    ],
+    [
+     240.0,
+     242.38
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.48
+    ],
+    [
+     30.0,
+     30.97
+    ],
+    [
+     45.0,
+     46.1
+    ],
+    [
+     60.0,
+     61.17
+    ],
+    [
+     75.0,
+     76.24
+    ],
+    [
+     90.0,
+     91.32
+    ],
+    [
+     105.0,
+     106.26
+    ],
+    [
+     120.0,
+     121.12
+    ],
+    [
+     135.0,
+     135.98
+    ],
+    [
+     150.0,
+     150.84
+    ],
+    [
+     165.0,
+     165.77
+    ],
+    [
+     180.0,
+     180.81
+    ],
+    [
+     195.0,
+     195.86
+    ],
+    [
+     210.0,
+     210.91
+    ],
+    [
+     225.0,
+     225.92
+    ],
+    [
+     240.0,
+     240.46
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.45
+    ],
+    [
+     30.0,
+     30.9
+    ],
+    [
+     45.0,
+     45.92
+    ],
+    [
+     60.0,
+     60.88
+    ],
+    [
+     75.0,
+     75.83
+    ],
+    [
+     90.0,
+     90.79
+    ],
+    [
+     105.0,
+     105.78
+    ],
+    [
+     120.0,
+     120.79
+    ],
+    [
+     135.0,
+     135.8
+    ],
+    [
+     150.0,
+     150.81
+    ],
+    [
+     165.0,
+     165.86
+    ],
+    [
+     180.0,
+     181.01
+    ],
+    [
+     195.0,
+     196.15
+    ],
+    [
+     210.0,
+     211.29
+    ],
+    [
+     225.0,
+     226.37
+    ],
+    [
+     240.0,
+     240.69
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     16.17
+    ],
+    [
+     30.0,
+     32.34
+    ],
+    [
+     45.0,
+     47.6
+    ],
+    [
+     60.0,
+     62.72
+    ],
+    [
+     75.0,
+     77.85
+    ],
+    [
+     90.0,
+     92.97
+    ],
+    [
+     105.0,
+     107.9
+    ],
+    [
+     120.0,
+     122.71
+    ],
+    [
+     135.0,
+     137.52
+    ],
+    [
+     150.0,
+     152.33
+    ],
+    [
+     165.0,
+     167.1
+    ],
+    [
+     180.0,
+     181.81
+    ],
+    [
+     195.0,
+     196.52
+    ],
+    [
+     210.0,
+     211.23
+    ],
+    [
+     225.0,
+     225.93
+    ],
+    [
+     240.0,
+     240.47
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "trainDays": [
+    "2026-10-01"
+   ],
+   "testDays": [
+    "2026-10-02",
+    "2026-10-04"
+   ],
+   "train": 14,
+   "test": 10,
+   "train_dE": [
+    2.069977313257699,
+    1.446387353848883
+   ],
+   "test_dE": [
+    2.71084865544348,
+    1.9280891182943658
+   ],
+   "testImproved": "10/10",
+   "params": {
+    "knot16": 2.62,
+    "knot40": 3.96,
+    "knot64": 2.53,
+    "knot96": 2.5,
+    "knot128": 1.73,
+    "knot160": 1.29,
+    "knot192": -0.55,
+    "knot224": 4.91,
+    "Redknot32": 1.03,
+    "Redknot96": 1.35,
+    "Redknot160": 0.75,
+    "Redknot224": 0.95,
+    "Greenknot32": 0.95,
+    "Greenknot96": 0.77,
+    "Greenknot160": 0.82,
+    "Greenknot224": 1.42,
+    "Blueknot32": 2.49,
+    "Blueknot96": 3.02,
+    "Blueknot160": 2.2,
+    "Blueknot224": 0.96,
+    "HueAdjustmentRed": 1.51,
+    "HueAdjustmentOrange": -5.99,
+    "HueAdjustmentYellow": -1.13,
+    "HueAdjustmentGreen": -0.63,
+    "HueAdjustmentAqua": -0.53,
+    "HueAdjustmentBlue": 0.52,
+    "SaturationAdjustmentRed": 1.18,
+    "SaturationAdjustmentOrange": -4.72,
+    "SaturationAdjustmentYellow": 0.57,
+    "SaturationAdjustmentBlue": 1.68,
+    "SaturationAdjustmentPurple": -0.94,
+    "SaturationAdjustmentMagenta": -0.62,
+    "LuminanceAdjustmentRed": 1.81,
+    "LuminanceAdjustmentOrange": -1.7,
+    "LuminanceAdjustmentBlue": -1.44,
+    "LuminanceAdjustmentPurple": 0.68,
+    "Saturation": -2.81,
+    "Vibrance": -0.69,
+    "RedHue": 3.7,
+    "GreenSaturation": -2.35,
+    "BlueSaturation": -6.99
+   },
+   "x": [
+    2.618,
+    3.96,
+    2.526,
+    2.501,
+    1.731,
+    1.294,
+    -0.547,
+    4.909,
+    1.033,
+    1.348,
+    0.751,
+    0.953,
+    0.955,
+    0.775,
+    0.817,
+    1.421,
+    2.495,
+    3.017,
+    2.2,
+    0.964,
+    1.507,
+    -5.988,
+    -1.129,
+    -0.63,
+    -0.532,
+    0.518,
+    0.42,
+    0.41,
+    1.178,
+    -4.719,
+    0.574,
+    -0.413,
+    -0.259,
+    1.681,
+    -0.938,
+    -0.621,
+    1.807,
+    -1.704,
+    -0.17,
+    0.215,
+    0.36,
+    -1.445,
+    0.678,
+    0.428,
+    -2.809,
+    -0.687,
+    3.696,
+    0.124,
+    0.414,
+    -2.349,
+    -0.022,
+    -6.988
+   ]
+  }
+ },
+ "make=sony;processing=Standard;style=Standard;saturation=25;contrast=0;sharpness=0;dro=off;effect=": {
+  "label": "Still profile, saturation +25",
+  "attrs": {
+   "HueAdjustmentYellow": 6,
+   "HueAdjustmentGreen": -11,
+   "HueAdjustmentAqua": -1,
+   "HueAdjustmentBlue": -1,
+   "HueAdjustmentPurple": -36,
+   "SaturationAdjustmentRed": -1,
+   "SaturationAdjustmentOrange": -7,
+   "SaturationAdjustmentGreen": 2,
+   "SaturationAdjustmentAqua": -5,
+   "SaturationAdjustmentBlue": -6,
+   "SaturationAdjustmentPurple": 1,
+   "SaturationAdjustmentMagenta": -1,
+   "LuminanceAdjustmentRed": 4,
+   "LuminanceAdjustmentOrange": 3,
+   "LuminanceAdjustmentYellow": -5,
+   "LuminanceAdjustmentGreen": -2,
+   "LuminanceAdjustmentBlue": -20,
+   "LuminanceAdjustmentPurple": -9,
+   "Saturation": -2,
+   "Vibrance": -2,
+   "RedHue": 4,
+   "RedSaturation": 1,
+   "GreenHue": -24,
+   "GreenSaturation": 5,
+   "BlueHue": 4,
+   "BlueSaturation": 1
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     19.75
+    ],
+    [
+     30.0,
+     32.43
+    ],
+    [
+     45.0,
+     45.01
+    ],
+    [
+     60.0,
+     58.42
+    ],
+    [
+     75.0,
+     73.14
+    ],
+    [
+     90.0,
+     88.33
+    ],
+    [
+     105.0,
+     104.23
+    ],
+    [
+     120.0,
+     120.61
+    ],
+    [
+     135.0,
+     137.3
+    ],
+    [
+     150.0,
+     154.36
+    ],
+    [
+     165.0,
+     170.25
+    ],
+    [
+     180.0,
+     183.79
+    ],
+    [
+     195.0,
+     197.12
+    ],
+    [
+     210.0,
+     209.57
+    ],
+    [
+     225.0,
+     222.29
+    ],
+    [
+     240.0,
+     238.64
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     13.99
+    ],
+    [
+     30.0,
+     27.99
+    ],
+    [
+     45.0,
+     43.94
+    ],
+    [
+     60.0,
+     60.2
+    ],
+    [
+     75.0,
+     76.46
+    ],
+    [
+     90.0,
+     92.71
+    ],
+    [
+     105.0,
+     107.75
+    ],
+    [
+     120.0,
+     121.97
+    ],
+    [
+     135.0,
+     136.19
+    ],
+    [
+     150.0,
+     150.41
+    ],
+    [
+     165.0,
+     164.99
+    ],
+    [
+     180.0,
+     180.29
+    ],
+    [
+     195.0,
+     195.58
+    ],
+    [
+     210.0,
+     210.88
+    ],
+    [
+     225.0,
+     226.12
+    ],
+    [
+     240.0,
+     240.56
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     14.15
+    ],
+    [
+     30.0,
+     28.29
+    ],
+    [
+     45.0,
+     44.01
+    ],
+    [
+     60.0,
+     59.96
+    ],
+    [
+     75.0,
+     75.91
+    ],
+    [
+     90.0,
+     91.87
+    ],
+    [
+     105.0,
+     106.87
+    ],
+    [
+     120.0,
+     121.25
+    ],
+    [
+     135.0,
+     135.62
+    ],
+    [
+     150.0,
+     150.0
+    ],
+    [
+     165.0,
+     164.63
+    ],
+    [
+     180.0,
+     179.78
+    ],
+    [
+     195.0,
+     194.93
+    ],
+    [
+     210.0,
+     210.08
+    ],
+    [
+     225.0,
+     225.21
+    ],
+    [
+     240.0,
+     240.11
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     14.56
+    ],
+    [
+     30.0,
+     29.13
+    ],
+    [
+     45.0,
+     45.73
+    ],
+    [
+     60.0,
+     62.64
+    ],
+    [
+     75.0,
+     79.55
+    ],
+    [
+     90.0,
+     96.46
+    ],
+    [
+     105.0,
+     111.3
+    ],
+    [
+     120.0,
+     124.76
+    ],
+    [
+     135.0,
+     138.21
+    ],
+    [
+     150.0,
+     151.66
+    ],
+    [
+     165.0,
+     165.62
+    ],
+    [
+     180.0,
+     180.58
+    ],
+    [
+     195.0,
+     195.54
+    ],
+    [
+     210.0,
+     210.5
+    ],
+    [
+     225.0,
+     225.45
+    ],
+    [
+     240.0,
+     240.23
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "trainDays": [
+    "2026-09-29a"
+   ],
+   "testDays": [
+    "2026-09-29b"
+   ],
+   "train": 14,
+   "test": 24,
+   "train_dE": [
+    2.9275730641343714,
+    1.3907104467599507
+   ],
+   "test_dE": [
+    3.0189199741138686,
+    2.2720062265251753
+   ],
+   "testImproved": "20/24",
+   "params": {
+    "knot16": 5.06,
+    "knot40": 0.54,
+    "knot64": -2.01,
+    "knot96": -1.59,
+    "knot128": 1.34,
+    "knot160": 5.73,
+    "knot192": 2.63,
+    "knot224": -2.8,
+    "Redknot32": -2.14,
+    "Redknot96": 3.21,
+    "Redknot224": 1.16,
+    "Greenknot32": -1.82,
+    "Greenknot96": 2.25,
+    "Blueknot32": -0.93,
+    "Blueknot96": 7.23,
+    "Blueknot160": 0.63,
+    "HueAdjustmentYellow": 5.55,
+    "HueAdjustmentGreen": -10.52,
+    "HueAdjustmentAqua": -0.82,
+    "HueAdjustmentBlue": -0.64,
+    "HueAdjustmentPurple": -36.3,
+    "SaturationAdjustmentRed": -1.12,
+    "SaturationAdjustmentOrange": -6.95,
+    "SaturationAdjustmentGreen": 1.91,
+    "SaturationAdjustmentAqua": -4.55,
+    "SaturationAdjustmentBlue": -6.49,
+    "SaturationAdjustmentPurple": 0.9,
+    "SaturationAdjustmentMagenta": -1.26,
+    "LuminanceAdjustmentRed": 4.03,
+    "LuminanceAdjustmentOrange": 2.74,
+    "LuminanceAdjustmentYellow": -5.03,
+    "LuminanceAdjustmentGreen": -2.31,
+    "LuminanceAdjustmentBlue": -20.08,
+    "LuminanceAdjustmentPurple": -8.83,
+    "Saturation": -1.56,
+    "Vibrance": -2.2,
+    "RedHue": 3.74,
+    "RedSaturation": 1.41,
+    "GreenHue": -23.92,
+    "GreenSaturation": 5.1,
+    "BlueHue": 3.71,
+    "BlueSaturation": 1.45
+   },
+   "x": [
+    5.064,
+    0.543,
+    -2.007,
+    -1.59,
+    1.343,
+    5.73,
+    2.628,
+    -2.802,
+    -2.144,
+    3.215,
+    -0.104,
+    1.155,
+    -1.82,
+    2.25,
+    -0.419,
+    0.219,
+    -0.929,
+    7.228,
+    0.635,
+    0.467,
+    -0.23,
+    0.348,
+    5.549,
+    -10.517,
+    -0.823,
+    -0.636,
+    -36.298,
+    -0.28,
+    -1.118,
+    -6.946,
+    -0.166,
+    1.913,
+    -4.552,
+    -6.487,
+    0.898,
+    -1.259,
+    4.028,
+    2.737,
+    -5.034,
+    -2.314,
+    0.163,
+    -20.075,
+    -8.834,
+    -0.02,
+    -1.559,
+    -2.199,
+    3.738,
+    1.414,
+    -23.917,
+    5.099,
+    3.705,
+    1.449
+   ]
+  }
+ },
+ "make=sony;processing=Portrait;style=Standard;saturation=0;contrast=0;sharpness=0;dro=auto;effect=": {
+  "label": "Portrait, DRO auto",
+  "attrs": {
+   "HueAdjustmentRed": 3,
+   "HueAdjustmentOrange": -4,
+   "HueAdjustmentYellow": -2,
+   "HueAdjustmentGreen": 1,
+   "HueAdjustmentAqua": 4,
+   "HueAdjustmentBlue": 4,
+   "HueAdjustmentPurple": -4,
+   "SaturationAdjustmentOrange": -11,
+   "SaturationAdjustmentYellow": 4,
+   "SaturationAdjustmentAqua": -1,
+   "SaturationAdjustmentBlue": -1,
+   "SaturationAdjustmentMagenta": -1,
+   "LuminanceAdjustmentRed": -2,
+   "LuminanceAdjustmentOrange": 1,
+   "LuminanceAdjustmentYellow": 4,
+   "LuminanceAdjustmentAqua": 1,
+   "LuminanceAdjustmentBlue": 1,
+   "LuminanceAdjustmentPurple": -1,
+   "LuminanceAdjustmentMagenta": -1,
+   "Saturation": -11,
+   "Vibrance": -1,
+   "RedHue": 7,
+   "RedSaturation": -2,
+   "GreenSaturation": -2,
+   "BlueSaturation": 1
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.81
+    ],
+    [
+     30.0,
+     30.59
+    ],
+    [
+     45.0,
+     45.61
+    ],
+    [
+     60.0,
+     61.27
+    ],
+    [
+     75.0,
+     76.82
+    ],
+    [
+     90.0,
+     92.34
+    ],
+    [
+     105.0,
+     107.69
+    ],
+    [
+     120.0,
+     122.91
+    ],
+    [
+     135.0,
+     137.85
+    ],
+    [
+     150.0,
+     152.44
+    ],
+    [
+     165.0,
+     167.26
+    ],
+    [
+     180.0,
+     182.53
+    ],
+    [
+     195.0,
+     197.84
+    ],
+    [
+     210.0,
+     213.28
+    ],
+    [
+     225.0,
+     228.57
+    ],
+    [
+     240.0,
+     241.79
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     14.95
+    ],
+    [
+     30.0,
+     29.9
+    ],
+    [
+     45.0,
+     44.86
+    ],
+    [
+     60.0,
+     59.83
+    ],
+    [
+     75.0,
+     74.79
+    ],
+    [
+     90.0,
+     89.75
+    ],
+    [
+     105.0,
+     104.73
+    ],
+    [
+     120.0,
+     119.71
+    ],
+    [
+     135.0,
+     134.69
+    ],
+    [
+     150.0,
+     149.67
+    ],
+    [
+     165.0,
+     164.8
+    ],
+    [
+     180.0,
+     180.21
+    ],
+    [
+     195.0,
+     195.63
+    ],
+    [
+     210.0,
+     211.04
+    ],
+    [
+     225.0,
+     226.38
+    ],
+    [
+     240.0,
+     240.69
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     14.83
+    ],
+    [
+     30.0,
+     29.66
+    ],
+    [
+     45.0,
+     44.7
+    ],
+    [
+     60.0,
+     59.78
+    ],
+    [
+     75.0,
+     74.85
+    ],
+    [
+     90.0,
+     89.92
+    ],
+    [
+     105.0,
+     105.08
+    ],
+    [
+     120.0,
+     120.29
+    ],
+    [
+     135.0,
+     135.5
+    ],
+    [
+     150.0,
+     150.72
+    ],
+    [
+     165.0,
+     165.91
+    ],
+    [
+     180.0,
+     181.06
+    ],
+    [
+     195.0,
+     196.21
+    ],
+    [
+     210.0,
+     211.36
+    ],
+    [
+     225.0,
+     226.45
+    ],
+    [
+     240.0,
+     240.73
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.25
+    ],
+    [
+     30.0,
+     30.49
+    ],
+    [
+     45.0,
+     45.6
+    ],
+    [
+     60.0,
+     60.67
+    ],
+    [
+     75.0,
+     75.75
+    ],
+    [
+     90.0,
+     90.83
+    ],
+    [
+     105.0,
+     106.17
+    ],
+    [
+     120.0,
+     121.69
+    ],
+    [
+     135.0,
+     137.21
+    ],
+    [
+     150.0,
+     152.72
+    ],
+    [
+     165.0,
+     167.91
+    ],
+    [
+     180.0,
+     182.42
+    ],
+    [
+     195.0,
+     196.94
+    ],
+    [
+     210.0,
+     211.45
+    ],
+    [
+     225.0,
+     225.96
+    ],
+    [
+     240.0,
+     240.48
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "trainDays": [
+    "2026-10-09"
+   ],
+   "testDays": [
+    "2026-10-22",
+    "2026-10-24",
+    "2026-10-27",
+    "2026-10-28"
+   ],
+   "train": 14,
+   "test": 9,
+   "train_dE": [
+    2.4721675015953246,
+    1.777065487884189
+   ],
+   "test_dE": [
+    2.254990581970222,
+    1.419925674466548
+   ],
+   "testImproved": "9/9",
+   "params": {
+    "knot16": 0.86,
+    "knot64": 1.44,
+    "knot96": 2.55,
+    "knot128": 3.04,
+    "knot160": 2.17,
+    "knot192": 2.75,
+    "knot224": 3.69,
+    "Redknot224": 1.43,
+    "Greenknot160": 0.86,
+    "Greenknot224": 1.5,
+    "Blueknot32": 0.53,
+    "Blueknot96": 0.86,
+    "Blueknot160": 3.07,
+    "Blueknot224": 1.0,
+    "HueAdjustmentRed": 2.78,
+    "HueAdjustmentOrange": -3.9,
+    "HueAdjustmentYellow": -1.8,
+    "HueAdjustmentGreen": 0.99,
+    "HueAdjustmentAqua": 4.21,
+    "HueAdjustmentBlue": 4.01,
+    "HueAdjustmentPurple": -4.04,
+    "SaturationAdjustmentOrange": -10.56,
+    "SaturationAdjustmentYellow": 3.69,
+    "SaturationAdjustmentAqua": -0.6,
+    "SaturationAdjustmentBlue": -1.18,
+    "SaturationAdjustmentMagenta": -1.3,
+    "LuminanceAdjustmentRed": -2.22,
+    "LuminanceAdjustmentOrange": 0.86,
+    "LuminanceAdjustmentYellow": 3.6,
+    "LuminanceAdjustmentAqua": 1.14,
+    "LuminanceAdjustmentBlue": 1.41,
+    "LuminanceAdjustmentPurple": -1.3,
+    "LuminanceAdjustmentMagenta": -0.68,
+    "Saturation": -10.93,
+    "Vibrance": -0.55,
+    "RedHue": 7.32,
+    "RedSaturation": -2.39,
+    "GreenSaturation": -1.77,
+    "BlueSaturation": 1.07
+   },
+   "x": [
+    0.864,
+    0.394,
+    1.444,
+    2.547,
+    3.037,
+    2.173,
+    2.75,
+    3.689,
+    -0.106,
+    -0.259,
+    -0.343,
+    1.428,
+    -0.361,
+    -0.05,
+    0.858,
+    1.501,
+    0.527,
+    0.864,
+    3.069,
+    0.997,
+    2.781,
+    -3.905,
+    -1.805,
+    0.986,
+    4.208,
+    4.013,
+    -4.042,
+    0.331,
+    0.13,
+    -10.561,
+    3.69,
+    -0.182,
+    -0.598,
+    -1.178,
+    -0.279,
+    -1.3,
+    -2.224,
+    0.856,
+    3.604,
+    -0.449,
+    1.142,
+    1.414,
+    -1.301,
+    -0.681,
+    -10.926,
+    -0.546,
+    7.321,
+    -2.385,
+    -0.255,
+    -1.768,
+    0.236,
+    1.07
+   ]
+  }
+ },
+ "make=sony;processing=Cine1;style=Standard;saturation=0;contrast=0;sharpness=0;dro=off;effect=": {
+  "label": "Cine1 profile",
+  "attrs": {
+   "HueAdjustmentRed": -1,
+   "HueAdjustmentOrange": 4,
+   "HueAdjustmentGreen": -16,
+   "HueAdjustmentAqua": -1,
+   "HueAdjustmentBlue": -8,
+   "HueAdjustmentPurple": -4,
+   "SaturationAdjustmentRed": -2,
+   "SaturationAdjustmentYellow": 9,
+   "SaturationAdjustmentGreen": 14,
+   "SaturationAdjustmentAqua": -1,
+   "SaturationAdjustmentBlue": -6,
+   "SaturationAdjustmentPurple": -4,
+   "SaturationAdjustmentMagenta": -1,
+   "LuminanceAdjustmentRed": -7,
+   "LuminanceAdjustmentOrange": -6,
+   "LuminanceAdjustmentYellow": -4,
+   "LuminanceAdjustmentGreen": 6,
+   "LuminanceAdjustmentBlue": -6,
+   "LuminanceAdjustmentPurple": -2,
+   "LuminanceAdjustmentMagenta": -1,
+   "Saturation": -15,
+   "Vibrance": 5,
+   "RedHue": -2,
+   "RedSaturation": 2,
+   "GreenHue": -16,
+   "GreenSaturation": -7,
+   "BlueHue": 20,
+   "BlueSaturation": -8
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     25.74
+    ],
+    [
+     30.0,
+     41.16
+    ],
+    [
+     45.0,
+     55.05
+    ],
+    [
+     60.0,
+     67.34
+    ],
+    [
+     75.0,
+     80.28
+    ],
+    [
+     90.0,
+     93.46
+    ],
+    [
+     105.0,
+     106.73
+    ],
+    [
+     120.0,
+     120.06
+    ],
+    [
+     135.0,
+     134.04
+    ],
+    [
+     150.0,
+     148.76
+    ],
+    [
+     165.0,
+     163.97
+    ],
+    [
+     180.0,
+     180.14
+    ],
+    [
+     195.0,
+     196.43
+    ],
+    [
+     210.0,
+     213.18
+    ],
+    [
+     225.0,
+     229.66
+    ],
+    [
+     240.0,
+     242.33
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.34
+    ],
+    [
+     30.0,
+     30.69
+    ],
+    [
+     45.0,
+     45.25
+    ],
+    [
+     60.0,
+     59.7
+    ],
+    [
+     75.0,
+     74.14
+    ],
+    [
+     90.0,
+     88.59
+    ],
+    [
+     105.0,
+     103.86
+    ],
+    [
+     120.0,
+     119.7
+    ],
+    [
+     135.0,
+     135.53
+    ],
+    [
+     150.0,
+     151.36
+    ],
+    [
+     165.0,
+     166.68
+    ],
+    [
+     180.0,
+     180.98
+    ],
+    [
+     195.0,
+     195.28
+    ],
+    [
+     210.0,
+     209.58
+    ],
+    [
+     225.0,
+     223.96
+    ],
+    [
+     240.0,
+     239.48
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     15.54
+    ],
+    [
+     30.0,
+     31.09
+    ],
+    [
+     45.0,
+     45.49
+    ],
+    [
+     60.0,
+     59.73
+    ],
+    [
+     75.0,
+     73.96
+    ],
+    [
+     90.0,
+     88.19
+    ],
+    [
+     105.0,
+     103.58
+    ],
+    [
+     120.0,
+     119.74
+    ],
+    [
+     135.0,
+     135.89
+    ],
+    [
+     150.0,
+     152.05
+    ],
+    [
+     165.0,
+     167.57
+    ],
+    [
+     180.0,
+     181.8
+    ],
+    [
+     195.0,
+     196.03
+    ],
+    [
+     210.0,
+     210.26
+    ],
+    [
+     225.0,
+     224.56
+    ],
+    [
+     240.0,
+     239.78
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     16.12
+    ],
+    [
+     30.0,
+     32.25
+    ],
+    [
+     45.0,
+     48.35
+    ],
+    [
+     60.0,
+     64.46
+    ],
+    [
+     75.0,
+     80.57
+    ],
+    [
+     90.0,
+     96.67
+    ],
+    [
+     105.0,
+     111.93
+    ],
+    [
+     120.0,
+     126.62
+    ],
+    [
+     135.0,
+     141.31
+    ],
+    [
+     150.0,
+     156.0
+    ],
+    [
+     165.0,
+     170.72
+    ],
+    [
+     180.0,
+     185.51
+    ],
+    [
+     195.0,
+     200.3
+    ],
+    [
+     210.0,
+     215.09
+    ],
+    [
+     225.0,
+     229.73
+    ],
+    [
+     240.0,
+     242.37
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "transferFrom": "Cine1 profile, saturation +17",
+   "test": 22,
+   "test_dE": [
+    6.485872142867544,
+    4.578763827009517
+   ],
+   "testImproved": "22/22",
+   "x": [
+    11.459,
+    10.95,
+    6.62,
+    2.727,
+    -0.829,
+    -1.422,
+    1.079,
+    4.816,
+    0.735,
+    -1.635,
+    1.912,
+    -1.075,
+    1.161,
+    -2.119,
+    2.826,
+    -0.458,
+    2.395,
+    7.117,
+    5.788,
+    4.89,
+    -1.306,
+    4.424,
+    -0.024,
+    -15.966,
+    -0.581,
+    -7.775,
+    -3.893,
+    0.187,
+    -2.163,
+    0.133,
+    8.775,
+    14.23,
+    -0.675,
+    -5.957,
+    -4.357,
+    -0.73,
+    -7.472,
+    -5.509,
+    -3.979,
+    5.696,
+    -0.165,
+    -5.673,
+    -1.541,
+    -0.502,
+    -14.862,
+    5.298,
+    -1.76,
+    2.424,
+    -16.409,
+    -7.11,
+    20.037,
+    -8.395
+   ]
+  }
+ },
+ "make=sony;processing=Movie;style=Standard;saturation=11;contrast=0;sharpness=0;dro=off;effect=": {
+  "label": "Movie profile, saturation +11",
+  "attrs": {
+   "HueAdjustmentRed": -23,
+   "HueAdjustmentOrange": 2,
+   "HueAdjustmentYellow": -12,
+   "HueAdjustmentGreen": -19,
+   "HueAdjustmentAqua": -2,
+   "HueAdjustmentBlue": 1,
+   "HueAdjustmentPurple": -15,
+   "HueAdjustmentMagenta": -33,
+   "SaturationAdjustmentRed": -9,
+   "SaturationAdjustmentOrange": -4,
+   "SaturationAdjustmentYellow": 5,
+   "SaturationAdjustmentGreen": -2,
+   "SaturationAdjustmentAqua": -2,
+   "SaturationAdjustmentBlue": -3,
+   "SaturationAdjustmentPurple": 2,
+   "SaturationAdjustmentMagenta": -16,
+   "LuminanceAdjustmentRed": 20,
+   "LuminanceAdjustmentOrange": 3,
+   "LuminanceAdjustmentYellow": -2,
+   "LuminanceAdjustmentGreen": 3,
+   "LuminanceAdjustmentAqua": 2,
+   "LuminanceAdjustmentBlue": -14,
+   "LuminanceAdjustmentPurple": -16,
+   "LuminanceAdjustmentMagenta": -19,
+   "Saturation": -3,
+   "Vibrance": 14,
+   "RedHue": -5,
+   "RedSaturation": -6,
+   "GreenHue": -53,
+   "GreenSaturation": 15,
+   "BlueHue": -8,
+   "BlueSaturation": 29
+  },
+  "curves": {
+   "ToneCurvePV2012": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     18.59
+    ],
+    [
+     30.0,
+     35.86
+    ],
+    [
+     45.0,
+     51.43
+    ],
+    [
+     60.0,
+     63.76
+    ],
+    [
+     75.0,
+     77.33
+    ],
+    [
+     90.0,
+     91.35
+    ],
+    [
+     105.0,
+     106.2
+    ],
+    [
+     120.0,
+     121.61
+    ],
+    [
+     135.0,
+     137.25
+    ],
+    [
+     150.0,
+     153.16
+    ],
+    [
+     165.0,
+     168.56
+    ],
+    [
+     180.0,
+     182.97
+    ],
+    [
+     195.0,
+     198.52
+    ],
+    [
+     210.0,
+     218.61
+    ],
+    [
+     225.0,
+     237.92
+    ],
+    [
+     240.0,
+     246.46
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Red": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     17.04
+    ],
+    [
+     30.0,
+     34.08
+    ],
+    [
+     45.0,
+     47.56
+    ],
+    [
+     60.0,
+     60.5
+    ],
+    [
+     75.0,
+     73.44
+    ],
+    [
+     90.0,
+     86.37
+    ],
+    [
+     105.0,
+     100.43
+    ],
+    [
+     120.0,
+     115.22
+    ],
+    [
+     135.0,
+     130.02
+    ],
+    [
+     150.0,
+     144.82
+    ],
+    [
+     165.0,
+     160.4
+    ],
+    [
+     180.0,
+     177.56
+    ],
+    [
+     195.0,
+     194.72
+    ],
+    [
+     210.0,
+     211.88
+    ],
+    [
+     225.0,
+     228.78
+    ],
+    [
+     240.0,
+     241.89
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Green": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     17.15
+    ],
+    [
+     30.0,
+     34.29
+    ],
+    [
+     45.0,
+     48.34
+    ],
+    [
+     60.0,
+     61.91
+    ],
+    [
+     75.0,
+     75.47
+    ],
+    [
+     90.0,
+     89.04
+    ],
+    [
+     105.0,
+     103.07
+    ],
+    [
+     120.0,
+     117.41
+    ],
+    [
+     135.0,
+     131.75
+    ],
+    [
+     150.0,
+     146.09
+    ],
+    [
+     165.0,
+     161.6
+    ],
+    [
+     180.0,
+     179.46
+    ],
+    [
+     195.0,
+     197.33
+    ],
+    [
+     210.0,
+     215.19
+    ],
+    [
+     225.0,
+     232.61
+    ],
+    [
+     240.0,
+     243.81
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ],
+   "ToneCurvePV2012Blue": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     15.0,
+     16.99
+    ],
+    [
+     30.0,
+     33.98
+    ],
+    [
+     45.0,
+     49.83
+    ],
+    [
+     60.0,
+     65.51
+    ],
+    [
+     75.0,
+     81.19
+    ],
+    [
+     90.0,
+     96.86
+    ],
+    [
+     105.0,
+     110.89
+    ],
+    [
+     120.0,
+     123.8
+    ],
+    [
+     135.0,
+     136.72
+    ],
+    [
+     150.0,
+     149.64
+    ],
+    [
+     165.0,
+     164.06
+    ],
+    [
+     180.0,
+     181.48
+    ],
+    [
+     195.0,
+     198.9
+    ],
+    [
+     210.0,
+     216.32
+    ],
+    [
+     225.0,
+     233.3
+    ],
+    [
+     240.0,
+     244.15
+    ],
+    [
+     255.0,
+     255.0
+    ]
+   ]
+  },
+  "chartAttrs": {},
+  "chartCurves": {},
+  "realPhoto": {
+   "transferFrom": "Movie profile, saturation +32",
+   "test": 9,
+   "test_dE": [
+    5.936693077942701,
+    5.809854092941091
+   ],
+   "testImproved": "5/9",
+   "x": [
+    3.83,
+    7.313,
+    3.052,
+    0.959,
+    1.821,
+    3.762,
+    2.498,
+    13.355,
+    4.348,
+    -4.451,
+    -5.319,
+    3.901,
+    4.58,
+    -1.532,
+    -4.354,
+    7.865,
+    4.244,
+    7.136,
+    -1.751,
+    8.581,
+    -22.652,
+    1.864,
+    -12.088,
+    -18.73,
+    -1.89,
+    0.815,
+    -15.274,
+    -32.52,
+    -8.788,
+    -4.175,
+    5.244,
+    -2.415,
+    -1.697,
+    -3.475,
+    1.983,
+    -16.124,
+    19.776,
+    3.001,
+    -2.329,
+    2.961,
+    1.995,
+    -13.85,
+    -15.81,
+    -18.9,
+    -2.517,
+    13.842,
+    -5.467,
+    -5.7,
+    -53.491,
+    14.836,
+    -7.927,
+    28.765
+   ]
+  }
+ }
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ConversionProfile application="XRFC" version="1.12.0.0">
+    <PropertyGroup device="X-T5" version="X-T5_0200" label="KODAK T-MAX P3200">
+        <SerialNumber>0000</SerialNumber>
+        <TetherRAWConditonCode>X-T5_0200</TetherRAWConditonCode>
+        <Editable>TRUE</Editable>
+        <SourceFileName/>
+        <Fileerror>NONE</Fileerror>
+        <RotationAngle>0</RotationAngle>
+        <StructVer>65536</StructVer>
+        <IOPCode>FF179502</IOPCode>
+        <ShootingCondition>OFF</ShootingCondition>
+        <FileType>JPG</FileType>
+        <ImageSize>L3x2</ImageSize>
+        <ImageQuality>Fine</ImageQuality>
+        <ExposureBias>0</ExposureBias>
+        <DynamicRange>400</DynamicRange>
+        <WideDRange>0</WideDRange>
+        <FilmSimulation>Acros</FilmSimulation>
+        <BlackImageTone>-1</BlackImageTone>
+        <MonochromaticColor_RG>-1</MonochromaticColor_RG>
+        <GrainEffect>STRONG</GrainEffect>
+        <GrainEffectSize>LARGE</GrainEffectSize>
+        <ChromeEffect>OFF</ChromeEffect>
+        <ColorChromeBlue>OFF</ColorChromeBlue>
+        <SmoothSkinEffect>OFF</SmoothSkinEffect>
+        <WBShootCond>OFF</WBShootCond>
+        <WhiteBalance>Temperature</WhiteBalance>
+        <WBShiftR>4</WBShiftR>
+        <WBShiftB>7</WBShiftB>
+        <WBColorTemp>5500K</WBColorTemp>
+        <HighlightTone>1</HighlightTone>
+        <ShadowTone>3</ShadowTone>
+        <Color>2</Color>
+        <Sharpness>2</Sharpness>
+        <NoisReduction>-4</NoisReduction>
+        <Clarity>1</Clarity>
+        <LensModulationOpt>ON</LensModulationOpt>
+        <ColorSpace>sRGB</ColorSpace>
+        <HDR/>
+        <DigitalTeleConv>OFF</DigitalTeleConv>
+        <PortraitEnhancer/>
+    </PropertyGroup>
+</ConversionProfile>

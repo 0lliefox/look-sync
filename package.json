@@ -1,0 +1,22 @@
+{
+  "name": "look-sync",
+  "version": "0.1.0",
+  "description": "Apply Fujifilm recipes and Sony looks to raw files as Lightroom Classic XMP sidecars",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/",
+    "package": "node build/package.js",
+    "install-app": "node build/package.js --install"
+  },
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "exiftool-vendored": "39.1.0",
+    "fast-xml-parser": "5.11.2"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.0",
+    "electron": "45.2.1"
+  }
+}

@@ -1,0 +1,119 @@
+{
+ "note": "Fitted on real ARW+JPG pairs by tools/camera/fit_sony_texture.py; noise reduction by ISO band.",
+ "sharpening": {
+  "Sharpness": 40,
+  "SharpenRadius": 2.2,
+  "SharpenDetail": 25,
+  "SharpenEdgeMasking": 0
+ },
+ "noiseReduction": [
+  {
+   "maxIso": 200,
+   "LuminanceSmoothing": 5
+  },
+  {
+   "maxIso": 800,
+   "LuminanceSmoothing": 30
+  },
+  {
+   "maxIso": 3200,
+   "LuminanceSmoothing": 55
+  },
+  {
+   "maxIso": 102400,
+   "LuminanceSmoothing": 55
+  }
+ ],
+ "report": {
+  "sharpening": {
+   "train": 8,
+   "test": 8,
+   "test_score": [
+    0.3639100338178744,
+    0.3257489732772755
+   ],
+   "testImproved": "8/8",
+   "bandRatios": [
+    [
+     1.1337498720042636,
+     0.9554984300387245,
+     0.9088087637791759,
+     0.952410603862961
+    ],
+    [
+     0.9937916610159289,
+     1.030730346506372,
+     0.9528185828202012,
+     0.9629803227684738
+    ]
+   ],
+   "kept": true
+  },
+  "noiseReduction": [
+   {
+    "maxIso": 200,
+    "LuminanceSmoothing": 5,
+    "kept": true,
+    "test_score": [
+     0.3627508354686455,
+     0.33898565531232644
+    ],
+    "testImproved": "4/6",
+    "bandRatios": [
+     1.053019230139331,
+     1.0745929697915808,
+     0.9637270945446317,
+     0.9708151314687797
+    ]
+   },
+   {
+    "maxIso": 800,
+    "LuminanceSmoothing": 30,
+    "kept": true,
+    "test_score": [
+     0.5328559896490525,
+     0.26629949879398296
+    ],
+    "testImproved": "6/6",
+    "bandRatios": [
+     1.0755924719740362,
+     1.0650823061543164,
+     0.9757421522651294,
+     0.9818743451326961
+    ]
+   },
+   {
+    "maxIso": 3200,
+    "LuminanceSmoothing": 55,
+    "kept": true,
+    "test_score": [
+     0.6563956448968237,
+     0.21290427138487464
+    ],
+    "testImproved": "6/6",
+    "bandRatios": [
+     0.9180825901612443,
+     1.033790639548529,
+     0.9278600810288304,
+     0.9426260393051082
+    ]
+   },
+   {
+    "maxIso": 102400,
+    "LuminanceSmoothing": 55,
+    "kept": true,
+    "test_score": [
+     0.8564148517631703,
+     0.263583473059076
+    ],
+    "testImproved": "6/6",
+    "bandRatios": [
+     0.7339207079219241,
+     1.2636014692209796,
+     1.0142503995309957,
+     0.9863273317518148
+    ]
+   }
+  ]
+ }
+}
